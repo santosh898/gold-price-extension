@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._.DS_Store
+
+# Packaged extension artifacts & keys
+*.zip
+*.xpi
+*.crx
+*.pem
+web-ext-artifacts/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs / temp
+*.log

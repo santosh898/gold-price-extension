@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gold Price: XAUUSD vs MCX</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div class="title-group">
+          <span class="dot" aria-hidden="true"></span>
+          <h1>Gold Price</h1>
+        </div>
+      </header>
+
+      <div class="progress-track" aria-hidden="true">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+      <div class="controls">
+        <div class="segmented" role="group" aria-label="Purity">
+          <button type="button" class="seg-btn active" data-purity="24kt">24kt</button>
+          <button type="button" class="seg-btn" data-purity="22kt">22kt</button>
+        </div>
+        <div class="segmented" role="group" aria-label="Weight">
+          <button type="button" class="seg-btn active" data-weight="1g">1g</button>
+          <button type="button" class="seg-btn" data-weight="1tula">1 tula</button>
+        </div>
+      </div>
+
+      <div id="errorBanner" class="error-banner hidden"></div>
+
+      <section class="card hero-card">
+        <div class="label-row">
+          <span class="label">MCX (GOLD1!)</span>
+        </div>
+        <div id="mcxPerGram" class="hero-value">₹--</div>
+        <div id="mcxMeta" class="subtext">₹-- / 10g</div>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <div class="label">XAUUSD (Spot)</div>
+          <div id="xauPerGram" class="value">₹--</div>
+          <div id="xauMeta" class="subtext">$-- / oz · ₹--/$</div>
+        </div>
+
+        <div class="card">
+          <div class="label-row">
+            <span class="label">MCX Premium</span>
+            <span id="diffPct" class="pill">--%</span>
+          </div>
+          <div id="diffPerGram" class="value">₹--</div>
+          <div id="diffMeta" class="subtext">MCX − XAUUSD / g</div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span id="updatedAt">Updating…</span>
+        <span id="fxNote">1 oz = 31.1035g</span>
+      </footer>
+    </main>
+
+    <script src="prices.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

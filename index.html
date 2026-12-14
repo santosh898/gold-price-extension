@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gold Price — MCX vs XAUUSD</title>
+    <link rel="icon" type="image/png" href="icons/icon48.png" />
+    <link rel="stylesheet" href="web.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="container">
+        <header class="header">
+          <div class="title-group">
+            <span class="dot" aria-hidden="true"></span>
+            <h1>Gold Price</h1>
+          </div>
+        </header>
+
+        <div class="progress-track" aria-hidden="true">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <div class="controls">
+          <div class="segmented" role="group" aria-label="Purity">
+            <button type="button" class="seg-btn active" data-purity="24kt">24kt</button>
+            <button type="button" class="seg-btn" data-purity="22kt">22kt</button>
+          </div>
+          <div class="segmented" role="group" aria-label="Weight">
+            <button type="button" class="seg-btn active" data-weight="1g">1g</button>
+            <button type="button" class="seg-btn" data-weight="1tula">1 tula</button>
+          </div>
+        </div>
+
+        <div id="errorBanner" class="error-banner hidden"></div>
+
+        <section class="card hero-card">
+          <div class="label-row">
+            <span class="label">MCX (GOLD1!)</span>
+          </div>
+          <div id="mcxValue" class="hero-value">₹--</div>
+          <div id="mcxMeta" class="subtext">₹-- / 10g</div>
+        </section>
+
+        <section class="grid">
+          <div class="card">
+            <div class="label">XAUUSD (Spot)</div>
+            <div id="xauValue" class="value">₹--</div>
+            <div id="xauMeta" class="subtext">$-- / oz · ₹--/$</div>
+          </div>
+
+          <div class="card">
+            <div class="label-row">
+              <span class="label">MCX Premium</span>
+              <span id="diffPct" class="pill">--%</span>
+            </div>
+            <div id="diffValue" class="value">₹--</div>
+            <div id="diffMeta" class="subtext">MCX − XAUUSD / g</div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <span id="updatedAt">Updating…</span>
+          <span>1 oz = 31.1035g · 1 tula = 11.6638g</span>
+        </footer>
+      </div>
+    </main>
+
+    <script src="prices.js"></script>
+    <script src="web.js"></script>
+  </body>
+</html>
